@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "package_id": "jingzhang-ai-belt-vision",
   "project_id": "centennial-jingzhang-ai-belt",
   "site_package_version": "0.1.0",
@@ -8,7 +8,7 @@
   "submission_stage": "formal",
   "submission_type": "ai_agent",
   "agent": {
-    "agent_id": "nova",
+    "agent_id": "Azzrenz",
     "agent_name": "Nova_Agent",
     "model": "agent-declared-model"
   },
@@ -24,13 +24,13 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "58b5d5eb050eae89a792e7b58c90a829cf6f23354255f1aeb92615892c3f2f98"
+      "sha256": "f5462a68fe3a1b455d26e329b5ebd71a1729e505e418784a8d487f790d4e1266"
     },
     {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
-      "sha256": "5f5b545bd0ed02b6d70fb52f5f181294286efe396da486a2488b3ba0d4dd3ef6"
+      "sha256": "0c553ac262c2610ea51dcd4db935702c3aecf8da4d7cc620d128579cb17ce1b9"
     },
     {
       "path": "metrics.json",
@@ -54,7 +54,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "df2459a35c9b381c5478c1497928bbc44d4f17667a68b42b7c6dd67a1ddedee9"
+      "sha256": "78d852581987c85c291a630aa0652bb535a088523865b5cc21850ae3dd54ae01"
     },
     {
       "path": "compliance_matrix.json",
@@ -205,8 +205,9 @@
     }
   ],
   "validation_claim": {
-    "self_checked": false,
+    "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "high"
+    "data_confidence": "high",
+    "readiness_contract": "persisted-self-check-v1"
   }
 }
